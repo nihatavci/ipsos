@@ -1,0 +1,21 @@
+Step,Theme,Visualization_Title,Turkey_Percentage,Turkey_Rank,Global_Average,Strategic_Value,Media_Hook,Insight_Quality
+1,AI Farkındalığı,AI'ı Anlayanlar,73,12,67,High,3/4 AI'ı anlıyor,Baseline
+2,AI Farkındalığı,AI Ürünlerini Bilenler,67,5,52,High,2/3 AI ürünlerini biliyor,Baseline
+3,AI Duygusal Tepki,AI'dan Heyecanlananlar,67,6,52,High,2/3 AI'dan heyecanlanıyor,Positive sentiment
+4,AI Duygusal Tepki,AI'dan Endişelenenler,58,11,53,High,Yarıdan fazlası endişeli,Cautious optimism
+5,AI Değerlendirmesi,AI'ın Faydalarına İnanlar,66,9,56,High,2/3 faydalarına inanıyor,Benefits focused
+6,Güven ve Endişe,AI'a İnsandan Fazla Güvenenler,57,15,54,Very High,İnsanlara değil AI'a güveniyor,Paradoxical trust
+7,Güven ve Endişe,Veri Korumasına Güvenenler,47,17,48,Medium,Yarısı veri korumasına güvenmiyor,Trust deficit
+8,Düzenleme Beklentisi,AI Açıklanmasını İsteyenler,79,18,79,High,5'te 4'ü açıklama istiyor,Transparency demand
+9,Gelecek Uygulamaları,Politik Reklamları AI Yapacak Diyenler,77,6,71,High,4/5'i politik AI reklamı bekliyor,Political concern
+10,Gelecek Uygulamaları,Arama Motoru AI Kullanacak Diyenler,76,21,79,High,4/5'i arama AI'ı bekliyor,Search acceptance
+11,Gelecek Uygulamaları,Restoran Siparişi AI Alacak Diyenler,78,10,73,Medium,4/5'i restoran AI'ı bekliyor,Service automation
+12,Gelecek Uygulamaları,Haber Yazısı AI Yazacak Diyenler,75,7,70,High,3/4'ü haber AI'ı bekliyor,Media disruption
+13,Gelecek Uygulamaları,Marka Reklamı AI Oluşturacak Diyenler,79,10,77,Medium,4/5'i reklam AI'ı bekliyor,Ad automation
+14,Gelecek Uygulamaları,AI Hedefli Reklam Yapacak Diyenler,75,15,76,Medium,3/4'ü hedefli AI reklamı bekliyor,Targeting acceptance
+15,Hayat Etkisi,AI Hayatını Değiştirdi Diyenler (Geçmiş),62,9,52,High,3/5'i geçmişte değişim yaşadı,Lived experience
+16,Hayat Etkisi,AI Hayatını Değiştirecek Diyenler (Gelecek),75,6,66,Very High,3/4'ü gelecekte değişim bekliyor,Future expectation
+17,İş Dünyası Etkisi,AI İşini İyileştirecek Diyenler,42,13,38,High,Sadece 2/5'i işini iyileştireceğini düşünüyor,Job ambivalence
+18,İş Dünyası Etkisi,AI Ekonomiyi İyileştirecek Diyenler,31,14,31,High,Sadece 1/3'ü ekonomiye fayda bekliyor,Economic skepticism
+19,İçerik Tercihi,Haber İçin İnsan Tercih Edenler,57,28,70,Medium,Haberde insan içeriği tercih ediyor,Human authenticity
+20,İçerik Tercihi,Film İçin İnsan Tercih Edenler,52,29,67,Medium,Filmde insan içeriği tercih ediyor,Creative preservation

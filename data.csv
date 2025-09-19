@@ -1,0 +1,62 @@
+measure,comparison,group,value
+none,none,tümü,100
+aifarkindaligi,none,tümü,100
+aifarkindaligi,bir,AI'ı anlıyor,73
+aifarkindaligi,bir,Anlamıyor,27
+aiurunbilgisi,none,tümü,100
+aiurunbilgisi,iki,AI ürünlerini biliyor,67
+aiurunbilgisi,iki,Bilmiyor,33
+aiheyecan,none,tümü,100
+aiheyecan,uc,Heyecanlı,67
+aiheyecan,uc,Heyecanlı değil,33
+aiendise,none,tümü,100
+aiendise,dort,Endişeli,58
+aiendise,dort,Endişeli değil,42
+aifaydalar,none,tümü,100
+aifaydalar,bes,Faydalı görüyor,66
+aifaydalar,bes,Faydalı görmüyor,34
+adaletguveni,none,tümü,100
+adaletguveni,alti,AI adil,57
+adaletguveni,alti,AI adil değil,43
+verikoruma,none,tümü,100
+verikoruma,yedi,Veri korumasına güveniyor,47
+verikoruma,yedi,Güvenmiyor,53
+seffaflik,none,tümü,100
+seffaflik,sekiz,AI açıklanmalı,79
+seffaflik,sekiz,Açıklanmasına gerek yok,21
+politikreklam,none,tümü,100
+politikreklam,dokuz,AI politik reklam yapacak,77
+politikreklam,dokuz,Yapmayacak,23
+aramaai,none,tümü,100
+aramaai,on,Arama AI kullanacak,76
+aramaai,on,Kullanmayacak,24
+restoranai,none,tümü,100
+restoranai,onbir,Restoran AI kullanacak,78
+restoranai,onbir,Kullanmayacak,22
+haberai,none,tümü,100
+haberai,oniki,Haber AI yazacak,75
+haberai,oniki,Yazmayacak,25
+markareklamai,none,tümü,100
+markareklamai,onuc,Marka AI kullanacak,79
+markareklamai,onuc,Kullanmayacak,21
+hedeflireklamai,none,tümü,100
+hedeflireklamai,ondort,Hedefli reklam AI yapacak,75
+hedeflireklamai,ondort,Yapmayacak,25
+gecmisdegisim,none,tümü,100
+gecmisdegisim,onbes,AI hayatımı değiştirdi,62
+gecmisdegisim,onbes,Değiştirmedi,38
+gelecekdegisim,none,tümü,100
+gelecekdegisim,onalti,AI hayatımı değiştirecek,75
+gelecekdegisim,onalti,Değiştirmeyecek,25
+isiyilestirme,none,tümü,100
+isiyilestirme,onyedi,AI işimi iyileştirecek,42
+isiyilestirme,onyedi,İyileştirmeyecek,58
+ekonomiiyilestirme,none,tümü,100
+ekonomiiyilestirme,onsekiz,AI ekonomiyi iyileştirecek,31
+ekonomiiyilestirme,onsekiz,İyileştirmeyecek,69
+habertercih,none,tümü,100
+habertercih,ondokuz,İnsan yapımı haber,57
+habertercih,ondokuz,AI yapımı haber,43
+filmtercih,none,tümü,100
+filmtercih,yirmi,İnsan yapımı film,52
+filmtercih,yirmi,AI yapımı film,48

@@ -1,0 +1,25 @@
+{
+  "name": "turkiye100kisiolsaydi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "serve -l 5173 ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nihatavci/turkiye100kisiolsaydi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nihatavci/turkiye100kisiolsaydi/issues"
+  },
+  "homepage": "https://github.com/nihatavci/turkiye100kisiolsaydi#readme",
+  "devDependencies": {
+    "serve": "^14.2.5"
+  }
+}
