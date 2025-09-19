@@ -22,17 +22,20 @@ This project presents Turkey's AI landscape through an interactive scroll-driven
 ## Quick Start
 
 ### Option 1: Using npm (Recommended)
+
 ```bash
 npm install
 npm run dev
 ```
 
 ### Option 2: Using npx serve
+
 ```bash
 npx serve .
 ```
 
 ### Option 3: Using Python
+
 ```bash
 python3 -m http.server 8000
 ```
@@ -55,18 +58,21 @@ ipsos/
 ## Deployment
 
 ### GitHub Pages
+
 1. Create a new repository on GitHub
 2. Push this code to the repository
 3. Enable GitHub Pages in repository settings
 4. Select source branch (usually `main`)
 
 ### Netlify
+
 1. Connect your GitHub repository to Netlify
 2. Set build command: `npm install`
 3. Set publish directory: `.` (root)
 4. Deploy
 
 ### Vercel
+
 1. Import project from GitHub
 2. No build configuration needed (static site)
 3. Deploy
@@ -74,11 +80,13 @@ ipsos/
 ## Customization
 
 ### Updating Data
+
 1. Modify `turkey_ai_monitor_refined_20steps.csv` with new data
 2. Update `data.csv` to match Odyssey format
 3. Adjust narrative in `index.html` sections
 
 ### Styling
+
 - Colors are defined in CSS variables at the top of `index.html`
 - Ipsos brand colors: `--ipsos-niagara`, `--ipsos-deep-teal`, `--story-blue`
 - Footer styling can be customized in the footer section
