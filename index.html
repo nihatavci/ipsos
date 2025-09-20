@@ -152,6 +152,58 @@
     }
     .ipsos-footer__social a span { color: #FFFFFF !important; }
 
+    /* Scroll Down Arrow */
+    .scroll-down-arrow {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 40px;
+      height: 40px;
+      border: 2px solid rgba(255, 255, 255, 0.8);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      animation: bounce 2s infinite;
+      z-index: 100;
+    }
+
+    .scroll-down-arrow:hover {
+      background: rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 1);
+      transform: translateX(-50%) scale(1.1);
+    }
+
+    .scroll-down-arrow::after {
+      content: '↓';
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {
+        transform: translateX(-50%) translateY(0);
+      }
+      40% {
+        transform: translateX(-50%) translateY(-10px);
+      }
+      60% {
+        transform: translateX(-50%) translateY(-5px);
+      }
+    }
+
+    /* Make hero section relative for absolute positioning */
+    .hero-section {
+      position: relative;
+      min-height: 100vh;
+    }
+
     .ipsos-footer__social a:hover {
       background-color: rgba(255, 255, 255, 0.12);
     }
@@ -322,7 +374,7 @@
         </a>
       </div>
       <div id="nav" class="nav">
-        <ul id="primary-nav" <div class="page section">
+        <ul id="primary-nav" <div class="page section hero-section">
           <div class="subcolumns">
             <div class="c75l">
               <div class="article section" style="color: #fff;">
@@ -343,6 +395,9 @@
                 <p>
                     İşte 100 nokta: her biri Türkiye'deki yetişkinlerin yüzde 1'ini temsil ediyor. 30 ülkeli Ipsos AI Monitor 2025'ten çıkarılmış stratejik bulgular.
                 </p>
+                
+                <!-- Scroll Down Arrow -->
+                <div class="scroll-down-arrow" onclick="scrollToContent()"></div>
 
                 <!-- CHAPTER 1: AI KNOWLEDGE LEADERSHIP -->
                 <p></p>
@@ -575,6 +630,37 @@
     </div>
   </footer>
 
-</body>
+  <script>
+    function scrollToContent() {
+      // Find the first data visualization section
+      const firstDataSection = document.querySelector('a[name*="MEASUREaifarkindaligi"]');
+      if (firstDataSection) {
+        firstDataSection.scrollIntoView({ 
+          behavior: 'smooth',
+          block: 'start'
+        });
+      } else {
+        // Fallback: scroll down by viewport height
+        window.scrollBy({
+          top: window.innerHeight,
+          behavior: 'smooth'
+        });
+      }
+    }
+
+    // Hide arrow after scrolling
+    window.addEventListener('scroll', function() {
+      const arrow = document.querySelector('.scroll-down-arrow');
+      if (arrow && window.scrollY > 100) {
+        arrow.style.opacity = '0';
+        arrow.style.pointerEvents = 'none';
+      } else if (arrow && window.scrollY <= 100) {
+        arrow.style.opacity = '1';
+        arrow.style.pointerEvents = 'auto';
+      }
+    });
+  </script>
+
+  </body>
 
 </html>
